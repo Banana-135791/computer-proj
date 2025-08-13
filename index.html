@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>日本风情</title>
+<style>
+    body {
+        margin: 0;
+        font-family: 'Noto Serif JP', serif;
+        background-image: url('background.jpg');
+        background-size: cover;
+        background-position: center;
+        background-repeat:    }
+    header {
+        background-color: #B33E3E;
+        color: white;
+        text-align: center;
+        padding: 2rem 1rem;
+    }
+    header h1 {
+        font-size: 2.5rem;
+        margin: 0;
+    }
+    header p {
+        font-size: 1.2rem;
+        opacity: 0.9;
+    }
+    section {
+        max-width: 1100px;
+        margin: auto;
+        padding: 2rem 1rem;
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 2rem;
+        align-items: start;
+    }
+    .card {
+        background: white;
+        border-radius: 12px;
+        overflow: hidden;
+        box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        transition: transform 0.3s ease;
+    }
+    .card:hover {
+        transform: translateY(-5px);
+    }
+    .card img {
+        width: 100%;
+        height: 200px;
+        object-fit: cover;
+    }
+    .card h2 {
+        margin: 0;
+        padding: 1rem;
+        background-color: #f7f0e9;
+        font-size: 1.4rem;
+        color: #b33e3e;
+    }
+    .card p {
+        padding: 1rem;
+        line-height: 1.6;
+    }
+    footer {
+        text-align: center;
+        background-color: #b33e3e;
+        color: white;
+        padding: 1rem;
+        font-size: 0.9rem;
+    }
+</style>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header>
+    <h1>日本风情</h1>
+    <p>感受东京的现代，京都的古韵，北海道的自然，富士山的壮丽，以及料理与动漫的魅力</p>
+</header>
+
+<section>
+    <div class="card">
+    <a href="https://www.gltjp.com/zh-hans/article/item/20183">
+    <img src="tokyo.jpg" alt="东京" style="width:350px;">
+</a>
+        <h2>东京</h2>
+        <p>东京是一座充满活力的国际大都市，高楼林立、霓虹闪烁，集合了购物、美食、文化与科技的精华。</p>
+    </div>
+    <div class="card">
+    <a href="https://www.gltjp.com/zh-hans/article/item/20183">
+    <img src="shibuya.jpg" alt="东京" style="width:350px;">
+</a>
+        <h2>涩谷</h2>
+        <p>以涩谷站为中心的涩谷地区是东京的副都心之一，邻近新宿站的代代木、千駄谷两地与新宿的办公商区、繁华街连成一气。</p>
+    </div>
+    <div class="card">
+    <a href="https://www.gotokyo.org/cn/destinations/western-tokyo/shibuya/index.html">
+    <img src="kyoto.jpg" alt="涩谷" style="width:350px;">
+</a>
+        <h2>京都</h2>
+        <p>京都以古老的寺庙、传统的茶屋和优雅的和服文化闻名，是感受日本千年历史的绝佳之地。</p>
+    </div>
+    <div class="card">
+    <a href="https://www.gltjp.com/zh-hans/article/item/20246">
+    <img src="hokkaido.jpg" alt="北海道" style="width:350px;">
+</a>
+        <h2>北海道</h2>
+        <p>北海道四季分明，春有樱花，夏可避暑，秋赏枫叶，冬日则是滑雪和温泉的乐园。</p>
+    </div>
+    <div class="card">
+    <a href="https://www.gltjp.com/zh-hans/article/item/20447">
+    <img src="fuji.jpg" alt="富士山" style="width:350px;">
+</a>
+        <h2>富士山</h2>
+        <p>作为日本的象征，富士山以完美的锥形与四季不同的景色吸引了无数旅人和摄影师。</p>
+    </div>
+    <div class="card">
+    <a href="https://www.byfood.com/zh/blog/travel-tips/japanese-traditional-foods">
+    <img src="sushi.jpg" alt="日本料理" style="width:350px;">
+</a>
+        <h2>日本料理</h2>
+        <p>寿司、拉面、天妇罗与其各种小吃等美食令人垂涎。</p>
+    </div>
+    <div class="card">
+    <a href="https://livejapan.com/zh-cn/go-visiting/go-traditional-culture">
+    <img src="cultural.jpg" alt="日本传统文化" style="width:350px;">
+</a>
+        <h2>日本传统文化</h2>
+        <p>日本的当地文化吸引各国游客前往旅游。</p>
+    </div>
+    <div class="card">
+    <a href="https://we-xpats.com/zh-cn/guide/as/jp/detail/11174">
+    <img src="anime.jpg" alt="动漫文化" style="width:350px;">
+</a>
+        <h2>动漫文化</h2>
+        <p>日本风靡全球的文化。</p>
+    </div>
+</section>
+
+<footer>
+    © 2025 日本风情网页示例 | 设计：日式和风
+</footer>
+
+</body>
+</html>
